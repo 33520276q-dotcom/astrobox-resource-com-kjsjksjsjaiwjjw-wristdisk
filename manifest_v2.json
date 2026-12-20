@@ -34,55 +34,61 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmrw5xring": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmrw6": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmws4": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmws441": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmws4xring": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmws3": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmb9p": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmws541": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     },
     "xmws5": {
-      "version": "1.2.15",
-      "file_name": "downloads/wristdisk-watch-1.2.15.rpk",
-      "versionCode": 19
+      "version": "1.2.17",
+      "file_name": "downloads/wristdisk-watch-1.2.17.rpk",
+      "versionCode": 21
     }
   },
-  "ext": {}
+  "ext": {
+    "forceUpdate": {
+      "version": "1.2.17",
+      "strategy": "prompt",
+      "reason": "修复了在部分设备上无法联网的问题"
+    }
+  }
 }
